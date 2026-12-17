@@ -1,4 +1,4 @@
-# whitescale
+# palette-dither
 
 Redraws a picture as pixel art in a fixed palette. It shrinks the picture to a small grid,
 swaps every pixel for the closest colour in the palette, dithers, and scales it back up with
@@ -17,13 +17,13 @@ Needs Python 3.11 or newer. Pillow is the only dependency.
 
 ```
 pip install .
-whitescale photo.jpg out.png
+palette-dither photo.jpg out.png
 ```
 
-Or without installing: `python -m whitescale photo.jpg out.png`.
+Or without installing: `python -m palette_dither photo.jpg out.png`.
 
 ```
-whitescale in.jpg out.png [--palette snow] [--width 96] [--scale 4]
+palette-dither in.jpg out.png [--palette snow] [--width 96] [--scale 4]
                           [--dither bayer] [--strength 1] [--no-fit]
 ```
 
@@ -53,7 +53,7 @@ From Python:
 
 ```python
 from PIL import Image
-from whitescale import convert, load_palette
+from palette_dither import convert, load_palette
 
 out = convert(Image.open("photo.jpg"), load_palette("nord"), width=128, scale=3, dither="floyd")
 out.save("out.png")

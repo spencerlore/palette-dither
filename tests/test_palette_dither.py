@@ -6,11 +6,11 @@ from pathlib import Path
 
 from PIL import Image
 
-from whitescale import convert, load_palette
-from whitescale.__main__ import main
-from whitescale.core import nearest, pair
-from whitescale.oklab import oklab
-from whitescale.palettes import parse, parse_hex
+from palette_dither import convert, load_palette
+from palette_dither.__main__ import main
+from palette_dither.core import nearest, pair
+from palette_dither.oklab import oklab
+from palette_dither.palettes import parse, parse_hex
 
 SNOW = load_palette("snow")
 

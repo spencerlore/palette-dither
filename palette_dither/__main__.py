@@ -9,7 +9,7 @@ from .palettes import BUILT_IN, load
 
 def main(argv=None):
     ap = argparse.ArgumentParser(
-        prog="whitescale", description="Redraw a picture as pixel art in a fixed palette.")
+        prog="palette-dither", description="Redraw a picture as pixel art in a fixed palette.")
     ap.add_argument("src", help="picture to read")
     ap.add_argument("out", help="picture to write (use .png to keep transparency)")
     ap.add_argument("--palette", default="snow",
@@ -29,7 +29,7 @@ def main(argv=None):
                              min(max(args.strength, 0.0), 1.0), not args.no_fit)
         result.save(args.out)
     except (OSError, ValueError) as e:
-        print(f"whitescale: {e}", file=sys.stderr)
+        print(f"palette-dither: {e}", file=sys.stderr)
         return 1
 
     used = {c[:3] for _, c in result.getcolors(result.width * result.height) if len(c) == 3 or c[3]}
