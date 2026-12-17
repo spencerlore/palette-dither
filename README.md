@@ -4,8 +4,8 @@ Redraws a picture as pixel art in a fixed palette. It shrinks the picture to a s
 swaps every pixel for the closest colour in the palette, dithers, and scales it back up with
 hard edges.
 
-I wrote it for the white-scale palette my site is drawn in (Nord's Snow Storm and a few deeper
-steps of the same hue), but it takes any list of colours.
+I wrote it for a white-scale palette (Nord's Snow Storm and a few deeper steps of the same
+hue), but it takes any list of colours.
 
 | source | `--palette snow` | `--palette aurora` |
 | --- | --- | --- |
