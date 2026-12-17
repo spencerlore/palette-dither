@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "whitescale"
+version = "0.1.0"
+description = "Redraw a picture as pixel art in a fixed palette."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Spencer Lore" }]
+requires-python = ">=3.11"
+dependencies = ["pillow"]
+
+[project.scripts]
+whitescale = "whitescale.__main__:main"
+
+[tool.setuptools]
+packages = ["whitescale"]
